@@ -12,7 +12,9 @@ function Header({ theme, setTheme }) {
 
       <h1 className="text-5xl font-extrabold mb-2 tracking-tight">Artem</h1>
 
-      <p className="text-2xl opacity-90 font-light">Trainee DevOps Engineer</p>
+      <p className="text-2xl opacity-90 font-light">
+        Trainee DevOps Engineer CI/CD
+      </p>
     </header>
   );
 }
